@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T00:02:14.564Z",
+  "updatedAt": "2026-12-04T14:39:43.476Z",
   "series": [
     {
       "dataFile": "a-returners-magic.json",
@@ -253,9 +253,9 @@
       "chapterCount": 179,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
-      "contentSyncNote": "Nguồn asurascans.com.",
+      "contentSyncNote": "Nguồn asurascans.com (dungeon-odyssey-ce13e3a9). Refresh toàn bộ URL ảnh chapter.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/dungeon-odyssey.f39586.webp",
-      "contentUpdatedAt": "2026-11-28T00:01:31.613Z",
+      "contentUpdatedAt": "2026-12-04T14:39:17.638Z",
       "featured": true
     },
     {
@@ -1437,9 +1437,9 @@
       "chapterCount": 285,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
-      "contentSyncNote": "Nguồn asurascans.com.",
+      "contentSyncNote": "Nguồn asurascans.com (the-great-mage-returns-after-4000-years-ce13e3a9). Refresh toàn bộ URL ảnh chapter.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/the-great-mage-returns-after-4000-years.c5b622.webp",
-      "contentUpdatedAt": "2026-12-01T00:04:32.250Z",
+      "contentUpdatedAt": "2026-12-04T14:39:34.511Z",
       "featured": true
     },
     {
@@ -1533,9 +1533,9 @@
       "chapterCount": 117,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
-      "contentSyncNote": null,
+      "contentSyncNote": "Nguồn asurascans.com (the-last-adventurer-ce13e3a9). Refresh toàn bộ URL ảnh chapter.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/the-last-adventurer.021ac2-400.webp",
-      "contentUpdatedAt": "2026-06-01T11:00:00.000Z",
+      "contentUpdatedAt": "2026-12-04T14:39:43.472Z",
       "featured": false
     },
     {
