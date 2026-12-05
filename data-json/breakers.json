@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/breakers-6f7fe6eb",
   "title": "Breakers",
   "fromChapter": 1,
-  "toChapter": 136,
-  "fetchedAt": "2026-12-03T00:05:29.069Z",
+  "toChapter": 137,
+  "fetchedAt": "2026-12-05T00:02:58.389Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/breakers.7f8d96.webp",
   "chapters": [
@@ -3060,6 +3060,31 @@
         "https://cdn.asurascans.com/asura-images/chapters/breakers/136/f98ce0.webp?v=1796218057",
         "https://cdn.asurascans.com/asura-images/chapters/breakers/136/f7dbf1.webp?v=1796218057",
         "https://cdn.asurascans.com/asura-images/chapters/breakers/136/f6a4ee.webp?v=1796218057"
+      ]
+    },
+    {
+      "title": "Chapter 137",
+      "chapter": 137,
+      "url": "https://asurascans.com/comics/breakers-6f7fe6eb/chapter/137",
+      "finalUrl": "https://asurascans.com/comics/breakers-ce13e3a9/chapter/137",
+      "total": 16,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/720cc4.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/9b9598.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/947a22.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/ffe01e.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/2beffa.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/1a1165.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/e9d640.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/2dd8ef.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/696a23.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/1d4861.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/872c3e.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/7356d9.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/2a7fca.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/25ea5d.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/7b8eaa.webp?v=1796404334",
+        "https://cdn.asurascans.com/asura-images/chapters/breakers/137/564f6e.webp?v=1796404334"
       ]
     }
   ]

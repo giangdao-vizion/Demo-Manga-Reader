@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/solo-farming-in-the-tower-7de80a82",
   "title": "Solo Farming In The Tower",
   "fromChapter": 1,
-  "toChapter": 155,
-  "fetchedAt": "2026-11-29T00:02:32.895Z",
+  "toChapter": 156,
+  "fetchedAt": "2026-12-05T00:02:05.111Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/solo-farming-in-the-tower.d60872.webp",
   "chapters": [
@@ -4441,6 +4441,39 @@
         "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/154/4146eb.webp?v=1795891122",
         "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/154/ad15d6.webp?v=1795891122",
         "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/154/acd64b.webp?v=1795891122"
+      ]
+    },
+    {
+      "title": "Chapter 156",
+      "chapter": 156,
+      "url": "https://asurascans.com/comics/solo-farming-in-the-tower-7de80a82/chapter/156",
+      "finalUrl": "https://asurascans.com/comics/solo-farming-in-the-tower-ce13e3a9/chapter/156",
+      "total": 24,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/f9270a.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/cb7048.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/27139d.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/e05f14.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/d339f4.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/16dc27.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/9d7e0f.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/f741d7.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/953ab3.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/151a67.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/27a6d8.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/831f79.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/6bc190.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/03589f.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/43ab95.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/fdb7fa.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/962830.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/d551bd.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/b1b834.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/2341a0.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/1d6605.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/8247aa.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/85af3a.webp?v=1796359331",
+        "https://cdn.asurascans.com/asura-images/chapters/solo-farming-in-the-tower/156/2466a0.webp?v=1796359331"
       ]
     }
   ]
