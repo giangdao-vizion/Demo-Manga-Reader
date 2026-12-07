@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/the-hero-returns-1d35e5bd",
   "title": "The Hero Returns",
   "fromChapter": 1,
-  "toChapter": 181,
-  "fetchedAt": "2026-12-01T00:04:34.659Z",
+  "toChapter": 182,
+  "fetchedAt": "2026-12-07T00:02:43.180Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/the-hero-returns.87c539.webp",
   "chapters": [
@@ -4439,6 +4439,38 @@
         "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/181/26d86f.webp?v=1795982261",
         "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/181/5079c1.webp?v=1795982261",
         "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/181/af9191.webp?v=1795982261"
+      ]
+    },
+    {
+      "title": "Chapter 182",
+      "chapter": 182,
+      "url": "https://asurascans.com/comics/the-hero-returns-1d35e5bd/chapter/182",
+      "finalUrl": "https://asurascans.com/comics/the-hero-returns-c3ec229b/chapter/182",
+      "total": 23,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/b20bf7.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/6868de.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/82e021.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/a9be60.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/06f70d.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/440525.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/0bb38a.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/12dcd6.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/06fca2.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/726adc.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/084251.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/889f96.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/ec2cba.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/771faa.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/8f124c.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/b9257c.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/1d95da.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/883554.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/260ad8.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/2bba21.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/bbaf76.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/ace7ab.webp?v=1796564134",
+        "https://cdn.asurascans.com/asura-images/chapters/the-hero-returns/182/978093.webp?v=1796564134"
       ]
     }
   ]
