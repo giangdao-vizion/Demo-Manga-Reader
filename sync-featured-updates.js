@@ -829,15 +829,17 @@ async function main() {
     }
   }
 
-  if (!args.dryRun && catalogDirty) {
-    catalog.updatedAt = new Date().toISOString();
+  if (!args.dryRun) {
+    const now = new Date().toISOString();
+    catalog.featuredSyncAt = now;
+    if (catalogDirty) catalog.updatedAt = now;
     await writeJson(catalogAbs, catalog);
-    await writeBrowserAssetVersion(catalog.updatedAt);
+    await writeBrowserAssetVersion(catalog.updatedAt, {
+      featuredSyncAt: catalog.featuredSyncAt,
+    });
     logLine("");
-    logLine(`  Đã lưu ${args.catalogPath}`);
-  } else if (!args.dryRun) {
-    logLine("");
-    logLine("  Không có thay đổi — giữ nguyên catalog");
+    if (catalogDirty) logLine(`  Đã lưu ${args.catalogPath}`);
+    else logLine(`  Không có chương mới — đã ghi featuredSyncAt (${now})`);
   }
 
   logLine("");

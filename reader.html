@@ -825,6 +825,58 @@
       display: block;
       flex-shrink: 0;
     }
+    .reader-settings-version {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin: 8px 0 0;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--stroke);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font: inherit;
+      font-size: 0.75rem;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    .reader-settings-version:hover,
+    .reader-settings-version[aria-expanded="true"] {
+      background: rgba(122, 242, 255, 0.12);
+      border-color: var(--accent-dim);
+      color: var(--accent);
+    }
+    .reader-settings-version-panel {
+      margin: 8px 0 0;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--stroke);
+      background: rgba(0, 0, 0, 0.22);
+      display: grid;
+      gap: 8px;
+    }
+    .reader-settings-version-panel[hidden] {
+      display: none;
+    }
+    .reader-settings-version-row {
+      display: grid;
+      gap: 2px;
+    }
+    .reader-settings-version-row .label {
+      font-size: 0.65rem;
+      font-weight: 650;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: var(--muted, rgba(255, 255, 255, 0.55));
+    }
+    .reader-settings-version-row .value {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text);
+      line-height: 1.35;
+      word-break: break-word;
+    }
     .reader-autoscroll-bar {
       position: fixed;
       z-index: 405;
@@ -1039,6 +1091,26 @@
       </svg>
       <span>Play · Tự cuộn</span>
     </button>
+    <button
+      type="button"
+      class="reader-settings-version"
+      id="readerVersionBtn"
+      aria-expanded="false"
+      aria-controls="readerVersionPanel"
+      title="Xem thời gian cập nhật"
+    >
+      Version
+    </button>
+    <div class="reader-settings-version-panel" id="readerVersionPanel" hidden>
+      <div class="reader-settings-version-row">
+        <div class="label">Cập nhật bộ truyện</div>
+        <div class="value" id="readerSeriesUpdatedAt">—</div>
+      </div>
+      <div class="reader-settings-version-row">
+        <div class="label">Featured sync lần cuối</div>
+        <div class="value" id="readerFeaturedSyncAt">—</div>
+      </div>
+    </div>
     <a class="reader-settings-home" id="readerSettingsHome" href="home.html">Về Home</a>
   </div>
   <div class="reader-autoscroll-bar" id="readerAutoScrollBar" hidden>
@@ -1217,6 +1289,10 @@
         settingsPopup: document.getElementById("readerSettingsPopup"),
         settingsClose: document.getElementById("readerSettingsClose"),
         settingsHome: document.getElementById("readerSettingsHome"),
+        versionBtn: document.getElementById("readerVersionBtn"),
+        versionPanel: document.getElementById("readerVersionPanel"),
+        seriesUpdatedAt: document.getElementById("readerSeriesUpdatedAt"),
+        featuredSyncAt: document.getElementById("readerFeaturedSyncAt"),
         autoScrollStartBtn: document.getElementById("readerAutoScrollStartBtn"),
         autoScrollBar: document.getElementById("readerAutoScrollBar"),
         autoScrollPlayPauseBtn: document.getElementById("autoScrollPlayPauseBtn"),
@@ -1488,6 +1564,7 @@
         if (!el.settingsPopup) return;
         el.settingsPopup.hidden = true;
         if (el.settingsBtn) el.settingsBtn.setAttribute("aria-expanded", "false");
+        closeReaderVersionPanel();
       }
 
       function openReaderSettings() {
@@ -1501,6 +1578,91 @@
         else openReaderSettings();
       }
 
+      function formatVersionTimestamp(raw) {
+        if (!raw) return "—";
+        const t = Date.parse(String(raw));
+        if (!Number.isFinite(t)) return "—";
+        try {
+          return new Intl.DateTimeFormat("vi-VN", {
+            timeZone: "Asia/Saigon",
+            year: "numeric",
+            month: "2-digit",
+            day: "2-digit",
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: false,
+          }).format(new Date(t)) + " (GMT+7)";
+        } catch (_) {
+          return new Date(t).toLocaleString("vi-VN") + " (GMT+7)";
+        }
+      }
+
+      function closeReaderVersionPanel() {
+        if (el.versionPanel) el.versionPanel.hidden = true;
+        if (el.versionBtn) el.versionBtn.setAttribute("aria-expanded", "false");
+      }
+
+      function seriesContentUpdatedAt() {
+        if (data && data.fetchedAt) return String(data.fetchedAt);
+        return "";
+      }
+
+      function featuredSyncAtValue() {
+        if (window.ComicHubAssets && typeof ComicHubAssets.featuredSyncAt === "function") {
+          const v = ComicHubAssets.featuredSyncAt();
+          if (v) return String(v);
+        }
+        if (typeof window.COMIC_HUB_FEATURED_SYNC_AT === "string" && window.COMIC_HUB_FEATURED_SYNC_AT) {
+          return window.COMIC_HUB_FEATURED_SYNC_AT;
+        }
+        return "";
+      }
+
+      async function refreshReaderVersionPanel() {
+        if (el.seriesUpdatedAt) {
+          el.seriesUpdatedAt.textContent = formatVersionTimestamp(seriesContentUpdatedAt());
+        }
+        let syncAt = featuredSyncAtValue();
+        // Prefer live catalog value when available (may be newer than asset-version.js).
+        try {
+          const catalogUrl = window.ComicHubAssets
+            ? ComicHubAssets.withVersion("manhwa-catalog.json")
+            : "manhwa-catalog.json";
+          const res = await fetch(catalogUrl, { cache: "no-cache" });
+          if (res.ok) {
+            const catalog = await res.json();
+            if (catalog && catalog.featuredSyncAt) syncAt = String(catalog.featuredSyncAt);
+            if (el.seriesUpdatedAt && dataFileName && Array.isArray(catalog.series)) {
+              const entry = catalog.series.find(function (s) {
+                return s && s.dataFile === dataFileName;
+              });
+              if (entry && entry.contentUpdatedAt) {
+                el.seriesUpdatedAt.textContent = formatVersionTimestamp(entry.contentUpdatedAt);
+              }
+            }
+          }
+        } catch (_) {
+          /* keep asset-version / fetchedAt fallbacks */
+        }
+        if (el.featuredSyncAt) {
+          el.featuredSyncAt.textContent = formatVersionTimestamp(syncAt);
+        }
+      }
+
+      async function openReaderVersionPanel() {
+        if (!el.versionPanel) return;
+        el.versionPanel.hidden = false;
+        if (el.versionBtn) el.versionBtn.setAttribute("aria-expanded", "true");
+        await refreshReaderVersionPanel();
+      }
+
+      function toggleReaderVersionPanel() {
+        if (!el.versionPanel) return;
+        if (el.versionPanel.hidden) openReaderVersionPanel();
+        else closeReaderVersionPanel();
+      }
+
       if (el.settingsBtn) {
         el.settingsBtn.addEventListener("click", function (ev) {
           ev.stopPropagation();
@@ -1511,6 +1673,12 @@
         el.settingsClose.addEventListener("click", function () {
           closeReaderSettings();
           if (el.settingsBtn) el.settingsBtn.focus();
+        });
+      }
+      if (el.versionBtn) {
+        el.versionBtn.addEventListener("click", function (ev) {
+          ev.stopPropagation();
+          toggleReaderVersionPanel();
         });
       }
       if (el.settingsHome) {

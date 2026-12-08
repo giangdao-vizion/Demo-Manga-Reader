@@ -1,9 +1,11 @@
 /**
  * Cache-bust token for static JSON (manhwa-catalog.json, data-json/*.json).
+ * Also exposes last featured:sync time for the reader Version dialog.
  * Bump whenever catalog/content is published — see catalog/lib/sync-asset-version.js.
  */
 (function (global) {
   var VERSION = "2026-12-08T00:04:47.594Z";
+  var FEATURED_SYNC_AT = "2026-12-08T00:04:47.594Z";
 
   function withVersion(url) {
     var v = VERSION || "";
@@ -20,9 +22,13 @@
   }
 
   global.COMIC_HUB_ASSET_VERSION = VERSION;
+  global.COMIC_HUB_FEATURED_SYNC_AT = FEATURED_SYNC_AT;
   global.ComicHubAssets = {
     version: function () {
       return VERSION;
+    },
+    featuredSyncAt: function () {
+      return FEATURED_SYNC_AT || "";
     },
     withVersion: withVersion,
   };
