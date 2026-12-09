@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/infinite-mage-1d35e5bd",
   "title": "Infinite Mage",
   "fromChapter": 1,
-  "toChapter": 196,
-  "fetchedAt": "2026-12-02T00:02:40.560Z",
+  "toChapter": 197,
+  "fetchedAt": "2026-12-09T00:04:58.178Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/infinite-mage.e79aed.webp",
   "chapters": [
@@ -4852,6 +4852,35 @@
         "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/196/f63d13.webp?v=1796137844",
         "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/196/2555cd.webp?v=1796137844",
         "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/196/8574b1.webp?v=1796137844"
+      ]
+    },
+    {
+      "title": "Chapter 197",
+      "chapter": 197,
+      "url": "https://asurascans.com/comics/infinite-mage-1d35e5bd/chapter/197",
+      "finalUrl": "https://asurascans.com/comics/infinite-mage-c3ec229b/chapter/197",
+      "total": 20,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/518473.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/22d7bd.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/bd5fc4.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/828415.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/6c3a22.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/8ea20d.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/9d0ad2.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/b6ab7b.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/590ab5.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/b87f2d.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/e8afa5.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/728c9a.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/f82b8d.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/1bcf12.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/87879a.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/da60b5.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/de87f8.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/437b35.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/32958a.webp?v=1796740881",
+        "https://cdn.asurascans.com/asura-images/chapters/infinite-mage/197/205ed7.webp?v=1796740881"
       ]
     }
   ]
