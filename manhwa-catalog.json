@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T00:02:17.364Z",
+  "updatedAt": "2026-12-12T16:14:44.117Z",
   "featuredSyncAt": "2026-12-12T00:02:17.364Z",
   "series": [
     {
@@ -1991,17 +1991,17 @@
       "dataFile": "one-punch-man-onepunchmanmau.json",
       "title": "ONE-PUNCH MAN",
       "displayTitle": "ONE-PUNCH MAN",
-      "subtitle": "Ch. 1–292 · one-punch-man-onepunchmanmau.json",
-      "source": "onepunchmanmau",
+      "subtitle": "Ch. 1–360 · one-punch-man-onepunchmanmau.json",
+      "source": "onepunchmantruyen",
       "fromChapter": 1,
-      "toChapter": 292,
-      "chapterCount": 292,
+      "toChapter": 360,
+      "chapterCount": 356,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
-      "contentSyncNote": "Nguồn onepunchmanmau.com (thay onepunchmantruyen).",
+      "contentSyncNote": "Nguồn onepunchmantruyen.com (onepunchmanmau.com DNS chết). Refresh toàn bộ chapter.",
       "coverUrl": "https://onepunchmanmau.com/wp-content/uploads/2025/12/opm/onepunch_chap_0262/onepunch_chapter_0262-1.png",
       "featured": true,
-      "contentUpdatedAt": "2026-06-01T11:00:00.000Z"
+      "contentUpdatedAt": "2026-12-12T16:14:44.105Z"
     },
     {
       "sqliteSeriesId": null,
