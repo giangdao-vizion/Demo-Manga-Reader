@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/reincarnator-1d35e5bd",
   "title": "Reincarnator",
   "fromChapter": 0,
-  "toChapter": 163,
-  "fetchedAt": "2026-12-09T00:05:14.732Z",
+  "toChapter": 164,
+  "fetchedAt": "2026-12-15T00:04:37.331Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/reincarnator.f10165.webp",
   "chapters": [
@@ -4171,6 +4171,36 @@
         "https://cdn.asurascans.com/asura-images/chapters/reincarnator/163/572ee7.webp?v=1796729073",
         "https://cdn.asurascans.com/asura-images/chapters/reincarnator/163/24b3f4.webp?v=1796729073",
         "https://cdn.asurascans.com/asura-images/chapters/reincarnator/163/23cbc4.webp?v=1796729073"
+      ]
+    },
+    {
+      "title": "Chapter 164",
+      "chapter": 164,
+      "url": "https://asurascans.com/comics/reincarnator-1d35e5bd/chapter/164",
+      "finalUrl": "https://asurascans.com/comics/reincarnator-a2cee785/chapter/164",
+      "total": 21,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/61574e.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/1127a9.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/db6aed.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/561857.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/c3142e.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/dc1289.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/e4c3bc.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/5da102.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/2f83c3.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/755a1c.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/5ac1c8.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/f6f94d.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/ab1f82.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/b25007.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/1f1b46.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/3bbe83.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/abbd32.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/b2b36e.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/dcf690.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/618311.webp?v=1797223746",
+        "https://cdn.asurascans.com/asura-images/chapters/reincarnator/164/c39d15.webp?v=1797223746"
       ]
     }
   ]
