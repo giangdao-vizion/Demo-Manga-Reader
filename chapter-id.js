@@ -69,7 +69,40 @@
     return -1;
   }
 
+  function readMarkTime(value) {
+    if (typeof value === "number" && value > 1) return value;
+    if (value && typeof value === "object") {
+      const t = Number(value.t || value.readAt || 0);
+      if (t > 1) return t;
+    }
+    return 0;
+  }
+
+  /**
+   * Chương user mở gần nhất (theo thời điểm đánh dấu), không phải số chương lớn nhất.
+   * Dữ liệu cũ chỉ lưu `1` thì trả null để caller dùng lịch sử đọc.
+   */
+  function pickMostRecentReadChapterId(chapters, readMap, dataFile) {
+    const file = String(dataFile || "").trim();
+    const book = readMap && readMap[file];
+    if (!book || typeof book !== "object") return null;
+    let bestT = 0;
+    let bestId = null;
+    for (const k of Object.keys(book)) {
+      if (!book[k]) continue;
+      const t = readMarkTime(book[k]);
+      if (t <= bestT) continue;
+      const idx = findChapterIndex(chapters, k);
+      if (idx < 0) continue;
+      bestT = t;
+      bestId = chapterReadId(chapters[idx], idx);
+    }
+    return bestId;
+  }
+
   function pickLatestReadChapterId(chapters, readMap, dataFile) {
+    const recent = pickMostRecentReadChapterId(chapters, readMap, dataFile);
+    if (recent) return recent;
     const file = String(dataFile || "").trim();
     const book = readMap && readMap[file];
     if (!book || typeof book !== "object") return null;
@@ -91,6 +124,8 @@
     parseChapterQuery,
     normalizeChapterId,
     findChapterIndex,
+    readMarkTime,
+    pickMostRecentReadChapterId,
     pickLatestReadChapterId,
   };
 })(typeof window !== "undefined" ? window : globalThis);

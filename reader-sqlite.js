@@ -30,8 +30,8 @@
         const k = String(manifestKey || "").trim() || "_";
         const c = String(chapterNum);
         const map = readChaptersLoadMap();
-        if (!map[k]) map[k] = Object.create(null);
-        map[k][c] = 1;
+        if (!map[k] || typeof map[k] !== "object") map[k] = Object.create(null);
+        map[k][c] = Date.now();
         readChaptersSaveMap(map);
       }
 

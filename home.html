@@ -1187,14 +1187,21 @@
         body.appendChild(meta);
         const chips = document.createElement("div");
         chips.className = "catalog-card__chips";
+        const readProgressChapter =
+          window.ComicHubHistory &&
+          typeof ComicHubHistory.latestReadChapterId === "function"
+            ? ComicHubHistory.latestReadChapterId(dataFile)
+            : null;
         const chipChapter =
           options.chipChapter != null && String(options.chipChapter).trim() !== ""
             ? String(options.chipChapter).trim()
-            : item.toChapter != null && String(item.toChapter).trim() !== ""
-              ? item.toChapter
-              : item.chapterCount != null
-                ? item.chapterCount
-                : null;
+            : readProgressChapter
+              ? readProgressChapter
+              : item.toChapter != null && String(item.toChapter).trim() !== ""
+                ? item.toChapter
+                : item.chapterCount != null
+                  ? item.chapterCount
+                  : null;
         if (chipChapter != null) {
           const c1 = document.createElement("span");
           c1.className = "catalog-card__chip";

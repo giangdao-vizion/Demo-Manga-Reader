@@ -5,6 +5,7 @@
 (function (global) {
   const KEY = "comic-hub-reading-history-v1";
   const RECENT_KEY = "comic-hub-recent-series-v1";
+  const READ_CHAPTERS_KEY = "reader-read-chapters-v1";
   const RECENT_MAX = 24;
   const INTENT_HOME_KEY = "comic-hub-intent-home";
   const CID = global.ComicHubChapterId;
@@ -58,6 +59,61 @@
     } catch {
       return null;
     }
+  }
+
+  function readChaptersBook(dataFile) {
+    const file = normalizeDataFile(dataFile);
+    if (!file) return null;
+    try {
+      const raw = localStorage.getItem(READ_CHAPTERS_KEY);
+      if (!raw) return null;
+      const j = JSON.parse(raw);
+      if (!j || typeof j !== "object" || Array.isArray(j)) return null;
+      const book = j[file];
+      return book && typeof book === "object" ? book : null;
+    } catch {
+      return null;
+    }
+  }
+
+  function seriesHasBeenRead(dataFile) {
+    const book = readChaptersBook(dataFile);
+    if (!book) return false;
+    return Object.keys(book).some(function (k) {
+      return !!book[k];
+    });
+  }
+
+  /**
+   * Chương đánh dấu đọc gần nhất theo thời điểm.
+   * Mốc cũ chỉ là `1` thì lấy chapter lần mở gần nhất trong danh sách recent.
+   */
+  function latestReadChapterId(dataFile) {
+    const file = normalizeDataFile(dataFile);
+    const book = readChaptersBook(file);
+    if (!book) return null;
+    let bestId = null;
+    let bestT = 0;
+    const markTime =
+      CID && CID.readMarkTime
+        ? CID.readMarkTime
+        : function (value) {
+            return typeof value === "number" && value > 1 ? value : 0;
+          };
+    for (const k of Object.keys(book)) {
+      if (!book[k]) continue;
+      const t = markTime(book[k]);
+      if (t > bestT) {
+        bestT = t;
+        bestId = normalizeChapterId(k) || k;
+      }
+    }
+    if (bestId) return bestId;
+    const recent = listRecent(100).find(function (row) {
+      return row && row.dataFile === file && row.chapterId;
+    });
+    if (recent && book[recent.chapterId]) return recent.chapterId;
+    return null;
   }
 
   function listRecent(limit) {
@@ -273,8 +329,8 @@
   }
 
   /**
-   * Chọn chapter cho dropdown detail: history reader > đã đọc (✓) > chapter cuối danh sách.
-   * Trả về chapterId (chapterKey), không phải số chapter trùng nhau.
+   * Chọn chapter cho dropdown detail: history reader > chương đọc gần nhất > chapter đầu.
+   * Chưa đọc bao giờ thì trả chương đầu, không phải chương cuối.
    */
   function pickDetailChapter(dataFile, chapters, readMap) {
     const file = normalizeDataFile(dataFile);
@@ -287,13 +343,23 @@
       }
     }
 
-    if (CID && CID.pickLatestReadChapterId) {
+    if (CID && CID.pickMostRecentReadChapterId) {
+      const recent = CID.pickMostRecentReadChapterId(chapters, readMap, file);
+      if (recent) return recent;
+    }
+
+    const fromRecentList = latestReadChapterId(file);
+    if (fromRecentList && CID && CID.findChapterIndex(chapters, fromRecentList) >= 0) {
+      return fromRecentList;
+    }
+
+    if (CID && CID.pickLatestReadChapterId && seriesHasBeenRead(file)) {
       const fromRead = CID.pickLatestReadChapterId(chapters, readMap, file);
       if (fromRead) return fromRead;
     }
 
-    const last = chapters[chapters.length - 1];
-    return CID ? CID.chapterReadId(last, chapters.length - 1) : String(chapters.length);
+    const first = chapters[0];
+    return CID ? CID.chapterReadId(first, 0) : "1";
   }
 
   function readerUrl(dataFile, chapterId, resume) {
@@ -402,6 +468,8 @@
     saveReader,
     touchRecent,
     listRecent,
+    seriesHasBeenRead,
+    latestReadChapterId,
     removeRecent,
     getResumeForReader,
     pickDetailChapter,
