@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T00:03:03.212Z",
+  "updatedAt": "2026-12-18T01:52:38.586Z",
   "featuredSyncAt": "2026-12-18T00:03:03.212Z",
   "series": [
     {
@@ -814,10 +814,10 @@
       "chapterCount": 331,
       "sqliteSeriesId": 53,
       "contentSyncComplete": true,
-      "contentSyncNote": "Nguồn asurascans.com (slug 7de80a82). Refresh toàn bộ URL ảnh chapter (chapters-merged / ?v=).",
+      "contentSyncNote": "Nguồn asurascans.com (slug a2cee785). Refresh toàn bộ URL ảnh chapter.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/overgeared.905990-400.webp",
       "featured": false,
-      "contentUpdatedAt": "2026-11-26T15:11:33.997Z"
+      "contentUpdatedAt": "2026-12-18T01:52:38.580Z"
     },
     {
       "dataFile": "overpowered-sword.json",
