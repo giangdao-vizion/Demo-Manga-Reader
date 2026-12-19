@@ -4,8 +4,8 @@
  * Bump whenever catalog/content is published — see catalog/lib/sync-asset-version.js.
  */
 (function (global) {
-  var VERSION = "2026-12-18T01:52:38.586Z";
-  var FEATURED_SYNC_AT = "2026-12-18T00:03:03.212Z";
+  var VERSION = "2026-12-19T00:02:43.432Z";
+  var FEATURED_SYNC_AT = "2026-12-19T00:02:43.432Z";
 
   function withVersion(url) {
     var v = VERSION || "";

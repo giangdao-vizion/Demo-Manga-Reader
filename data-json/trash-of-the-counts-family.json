@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/trash-of-the-counts-family-1d35e5bd",
   "title": "Trash Of The Counts Family",
   "fromChapter": 0,
-  "toChapter": 198,
-  "fetchedAt": "2026-12-12T00:01:59.985Z",
+  "toChapter": 199,
+  "fetchedAt": "2026-12-19T00:02:16.214Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/trash-of-the-counts-family.b543fa.webp",
   "chapters": [
@@ -4960,6 +4960,31 @@
         "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/198/35b38a.webp?v=1797012043",
         "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/198/420720.webp?v=1797012043",
         "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/198/dee5e0.webp?v=1797012043"
+      ]
+    },
+    {
+      "title": "Chapter 199",
+      "chapter": 199,
+      "url": "https://asurascans.com/comics/trash-of-the-counts-family-6f7fe6eb/chapter/199",
+      "finalUrl": "https://asurascans.com/comics/trash-of-the-counts-family-a2cee785/chapter/199",
+      "total": 16,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/e622dc.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/657725.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/8528ff.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/bd35f5.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/9d3feb.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/074f23.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/627d6c.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/f92a72.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/fc598e.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/0f7c8e.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/cdfa47.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/c8789f.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/89df3d.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/fe6ea2.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/36dd01.webp?v=1797584754",
+        "https://cdn.asurascans.com/asura-images/chapters/trash-of-the-counts-family/199/aab168.webp?v=1797584754"
       ]
     }
   ]
