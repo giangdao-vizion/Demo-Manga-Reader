@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/genius-archers-streaming-7de80a82",
   "title": "Genius Archers Streaming",
   "fromChapter": 1,
-  "toChapter": 120,
-  "fetchedAt": "2026-12-12T00:01:18.177Z",
+  "toChapter": 121,
+  "fetchedAt": "2026-12-20T00:00:53.050Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/genius-archers-streaming.fda7ec.webp",
   "chapters": [
@@ -3338,6 +3338,31 @@
         "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/120/20eb6e.webp?v=1796999570",
         "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/120/c3105e.webp?v=1796999570",
         "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/120/c3bdb5.webp?v=1796999570"
+      ]
+    },
+    {
+      "title": "Chapter 121",
+      "chapter": 121,
+      "url": "https://asurascans.com/comics/genius-archers-streaming-7de80a82/chapter/121",
+      "finalUrl": "https://asurascans.com/comics/genius-archers-streaming-a2cee785/chapter/121",
+      "total": 16,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/bad55b.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/c72b13.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/5e026c.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/3d782e.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/0ee0ab.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/bc775f.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/757abf.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/afc8df.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/69b85b.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/703f3e.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/446ac7.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/d0ad1c.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/606560.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/633c2e.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/d13534.webp?v=1797655969",
+        "https://cdn.asurascans.com/asura-images/chapters/genius-archers-streaming/121/70722f.webp?v=1797655969"
       ]
     }
   ]
