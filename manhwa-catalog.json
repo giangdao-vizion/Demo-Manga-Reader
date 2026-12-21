@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T00:01:55.529Z",
-  "featuredSyncAt": "2026-12-20T00:01:55.529Z",
+  "updatedAt": "2026-12-21T00:04:52.600Z",
+  "featuredSyncAt": "2026-12-21T00:04:52.600Z",
   "series": [
     {
       "dataFile": "a-returners-magic.json",
@@ -919,16 +919,16 @@
       "dataFile": "reformation-of-the-deadbeat-noble.json",
       "title": "Reformation Of The Deadbeat Noble",
       "displayTitle": "Reformation Of The Deadbeat Noble",
-      "subtitle": "Ch. 1–172 · reformation-of-the-deadbeat-noble.json",
+      "subtitle": "Ch. 1–173 · reformation-of-the-deadbeat-noble.json",
       "source": "asura",
       "fromChapter": 1,
-      "toChapter": 172,
-      "chapterCount": 172,
+      "toChapter": 173,
+      "chapterCount": 173,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
       "contentSyncNote": "Nguồn asurascans.com (reformation-of-the-deadbeat-noble-7de80a82). Refresh toàn bộ URL ảnh chapter.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/reformation-of-the-deadbeat-noble.35b8e9.webp",
-      "contentUpdatedAt": "2026-12-12T00:01:33.377Z",
+      "contentUpdatedAt": "2026-12-21T00:04:00.394Z",
       "featured": true
     },
     {
@@ -1175,17 +1175,17 @@
       "dataFile": "solo-max-level-newbie-ch180-252.json",
       "title": "Solo Max-Level Newbie",
       "displayTitle": "Solo Max-Level Newbie",
-      "subtitle": "Ch. 0–289 · solo-max-level-newbie-ch180-252.json",
+      "subtitle": "Ch. 0–290 · solo-max-level-newbie-ch180-252.json",
       "source": "asura",
       "fromChapter": 0,
-      "toChapter": 289,
-      "chapterCount": 290,
+      "toChapter": 290,
+      "chapterCount": 291,
       "sqliteSeriesId": 5,
       "contentSyncComplete": true,
       "contentSyncNote": "Nguồn asurascans.com (slug 7ba78ec7). Refresh toàn bộ URL ảnh chapter (CDN rehash / ?v=).",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/solo-max-level-newbie.bac83f.webp",
       "featured": true,
-      "contentUpdatedAt": "2026-12-11T00:01:30.553Z"
+      "contentUpdatedAt": "2026-12-21T00:04:08.459Z"
     },
     {
       "dataFile": "spirit-farmer.json",
@@ -1479,16 +1479,16 @@
       "dataFile": "the-hero-returns.json",
       "title": "The Hero Returns",
       "displayTitle": "The Hero Returns",
-      "subtitle": "Ch. 1–183 · the-hero-returns.json",
+      "subtitle": "Ch. 1–184 · the-hero-returns.json",
       "source": "asura",
       "fromChapter": 1,
-      "toChapter": 183,
-      "chapterCount": 183,
+      "toChapter": 184,
+      "chapterCount": 184,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
       "contentSyncNote": "Nguồn asurascans.com.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/the-hero-returns.87c539.webp",
-      "contentUpdatedAt": "2026-12-14T00:05:30.207Z",
+      "contentUpdatedAt": "2026-12-21T00:04:16.108Z",
       "featured": true
     },
     {
