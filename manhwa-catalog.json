@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T00:02:26.547Z",
-  "featuredSyncAt": "2026-12-25T00:02:26.547Z",
+  "updatedAt": "2026-12-26T00:01:47.962Z",
+  "featuredSyncAt": "2026-12-26T00:01:47.962Z",
   "series": [
     {
       "dataFile": "a-returners-magic.json",
@@ -1751,16 +1751,16 @@
       "dataFile": "trash-of-the-counts-family.json",
       "title": "Trash Of The Counts Family",
       "displayTitle": "Trash Of The Counts Family",
-      "subtitle": "Ch. 0–199 · trash-of-the-counts-family.json",
+      "subtitle": "Ch. 0–200 · trash-of-the-counts-family.json",
       "source": "asura",
       "fromChapter": 0,
-      "toChapter": 199,
-      "chapterCount": 200,
+      "toChapter": 200,
+      "chapterCount": 201,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
       "contentSyncNote": "Nguồn asurascans.com (slug 6f7fe6eb). Refresh ảnh hỏng: ch.121,123,135,145,153,154,157,166,168,185.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/trash-of-the-counts-family.b543fa.webp",
-      "contentUpdatedAt": "2026-12-19T00:02:16.216Z",
+      "contentUpdatedAt": "2026-12-26T00:01:20.615Z",
       "featured": true
     },
     {
