@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T00:01:47.962Z",
-  "featuredSyncAt": "2026-12-26T00:01:47.962Z",
+  "updatedAt": "2026-12-27T00:03:07.343Z",
+  "featuredSyncAt": "2026-12-27T00:03:07.343Z",
   "series": [
     {
       "dataFile": "a-returners-magic.json",
@@ -199,16 +199,16 @@
       "dataFile": "doctors-rebirth.json",
       "title": "Doctors Rebirth",
       "displayTitle": "Doctors Rebirth",
-      "subtitle": "Ch. 1–255 · doctors-rebirth.json",
+      "subtitle": "Ch. 1–256 · doctors-rebirth.json",
       "source": "asura",
       "fromChapter": 1,
-      "toChapter": 255,
-      "chapterCount": 255,
+      "toChapter": 256,
+      "chapterCount": 256,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
       "contentSyncNote": "Nguồn asurascans.com.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/doctors-rebirth.283895.webp",
-      "contentUpdatedAt": "2026-12-13T00:02:06.615Z",
+      "contentUpdatedAt": "2026-12-27T00:02:04.109Z",
       "featured": true
     },
     {
@@ -2115,17 +2115,17 @@
       "dataFile": "magic-academys-genius-blinker.json",
       "title": "Magic Academy's Genius Blinker",
       "displayTitle": "Magic Academy's Genius Blinker",
-      "subtitle": "Ch. 1–107 · magic-academys-genius-blinker.json",
+      "subtitle": "Ch. 1–108 · magic-academys-genius-blinker.json",
       "source": "asura",
       "fromChapter": 1,
-      "toChapter": 107,
-      "chapterCount": 107,
+      "toChapter": 108,
+      "chapterCount": 108,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
       "contentSyncNote": "Nguồn asurascans.com.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/magic-academys-genius-blinker.bebbd0.webp",
       "featured": true,
-      "contentUpdatedAt": "2026-12-20T00:01:44.433Z"
+      "contentUpdatedAt": "2026-12-27T00:02:54.732Z"
     },
     {
       "dataFile": "steel-eating-player.json",
