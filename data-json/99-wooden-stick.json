@@ -3,8 +3,8 @@
   "homeUrl": "https://www.mgeko.cc/manga/99-wooden-stick/",
   "title": "+99 Wooden stick",
   "fromChapter": 1,
-  "toChapter": 231,
-  "fetchedAt": "2026-10-12T16:26:24.918Z",
+  "toChapter": 232,
+  "fetchedAt": "2026-12-28T06:01:31.009Z",
   "source": "mgeko",
   "chapters": [
     {
@@ -55453,6 +55453,36 @@
         "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-231/21.jpg",
         "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-231/22.jpg",
         "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-231/23.jpg",
+        "https://imgsrv5.com/credits-mgeko.png"
+      ]
+    },
+    {
+      "title": "Chapter 232-eng-li",
+      "chapter": 232,
+      "chapterKey": "232",
+      "chapterLabel": "232-eng-li",
+      "url": "https://www.mgeko.cc/reader/en/99-wooden-stick-chapter-232-eng-li/",
+      "finalUrl": "https://www.mgeko.cc/reader/en/99-wooden-stick-chapter-232-eng-li/",
+      "total": 19,
+      "images": [
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/0.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/1.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/2.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/3.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/4.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/5.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/6.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/7.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/8.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/9.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/10.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/11.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/12.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/13.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/14.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/15.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/16.jpg",
+        "https://imgsrv5.com/sv2/comic/99-wooden-stick/chapter-232/17.jpg",
         "https://imgsrv5.com/credits-mgeko.png"
       ]
     }
