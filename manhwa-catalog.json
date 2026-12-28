@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T00:03:07.343Z",
-  "featuredSyncAt": "2026-12-27T00:03:07.343Z",
+  "updatedAt": "2026-12-28T00:04:02.931Z",
+  "featuredSyncAt": "2026-12-28T00:04:02.931Z",
   "series": [
     {
       "dataFile": "a-returners-magic.json",
@@ -599,16 +599,16 @@
       "dataFile": "margraves-bastard-son-was-the-emperor.json",
       "title": "Margraves Bastard Son Was The Emperor",
       "displayTitle": "Margraves Bastard Son Was The Emperor",
-      "subtitle": "Ch. 1–139 · margraves-bastard-son-was-the-emperor.json",
+      "subtitle": "Ch. 1–140 · margraves-bastard-son-was-the-emperor.json",
       "source": "asura",
       "fromChapter": 1,
-      "toChapter": 139,
-      "chapterCount": 139,
+      "toChapter": 140,
+      "chapterCount": 140,
       "sqliteSeriesId": null,
       "contentSyncComplete": false,
       "contentSyncNote": "Nguồn asurascans.com.",
       "coverUrl": "https://cdn.asurascans.com/asura-images/covers/margraves-bastard-son-was-the-emperor.190eca.webp",
-      "contentUpdatedAt": "2026-12-22T00:04:33.806Z",
+      "contentUpdatedAt": "2026-12-28T00:03:04.650Z",
       "featured": true
     },
     {
