@@ -3,7 +3,8 @@
  * Crawl full series from one mgeko chapter URL.
  *
  * Flow:
- * - Parse chapter list from select#cars on the reader page.
+ * - Parse chapter list from the reader page's chapter select
+ *   (#chapter-select-top / #chapter-select-bottom, legacy #cars).
  * - Resolve home URL from div.titles > h1 > a then fetch title + coverUrl.
  * - Merge with existing data-json file: only fetch missing chapters by default.
  * - Fetch chapter images in parallel (default concurrency = 5).
@@ -150,12 +151,26 @@ async function fetchHtml(url, cookie) {
   };
 }
 
+const CHAPTER_SELECTORS = ["#chapter-select-top", "#chapter-select-bottom", "#cars"];
+
+function findChapterSelect($) {
+  for (const selector of CHAPTER_SELECTORS) {
+    const select = $(selector).first();
+    if (select.length && select.find("option").length) return select;
+  }
+  // Fallback if mgeko renames the select again.
+  const fallback = $("select")
+    .filter((_, el) => $(el).find('option[value*="/reader/"]').length > 0)
+    .first();
+  return fallback;
+}
+
 function extractChaptersFromReaderHtml(html, baseUrl) {
   const $ = cheerio.load(html);
   const out = [];
   const seen = new Set();
 
-  $("#cars option").each((idx, el) => {
+  findChapterSelect($).find("option").each((idx, el) => {
     const raw = String($(el).attr("value") || "").trim();
     if (!raw) return;
     let abs = "";
@@ -445,11 +460,13 @@ async function main() {
   console.error(`Fetch reader page: ${chapterUrl}`);
   const reader = await fetchHtml(chapterUrl, cookie);
   const baseChapterList = extractChaptersFromReaderHtml(reader.html, reader.finalUrl);
+  if (!findChapterSelect(cheerio.load(reader.html)).length) {
+    throw new Error(
+      `Không tìm thấy chapter list trên trang reader (${CHAPTER_SELECTORS.join(", ")}).`
+    );
+  }
   const currentChapter = extractCurrentChapterFromReaderHtml(reader.html, reader.finalUrl);
   const chapterList = injectCurrentChapterInOrder(baseChapterList, currentChapter);
-  if (!chapterList.length) {
-    throw new Error("Không tìm thấy chapter list trong select#cars.");
-  }
 
   const homeUrl = extractHomeUrlFromReaderHtml(reader.html, reader.finalUrl);
   let title = null;
@@ -513,7 +530,6 @@ async function main() {
 
   let skipped = 0;
   const targets = [];
-  const carry = new Map();
   for (const item of ordered) {
     const keyUrl = normalizeUrl(item.url);
     const old =
@@ -523,7 +539,6 @@ async function main() {
       null;
     if (!args.force && old && Array.isArray(old.images) && old.images.length > 0) {
       skipped++;
-      carry.set(item.url, old);
       continue;
     }
     targets.push(item);
@@ -548,7 +563,16 @@ async function main() {
     process.stderr.write(
       `\r[${idx + 1}/${targets.length}] Ch.${item.chapterKey || item.chapter} (${item.label})`
     );
-    const result = await fetchMgekoImagesFromUrl(item.url, { cookie });
+    let result = { ok: false, status: 0, statusText: "", images: [] };
+    for (let attempt = 0; attempt < 3; attempt++) {
+      try {
+        result = await fetchMgekoImagesFromUrl(item.url, { cookie });
+      } catch (e) {
+        result = { ok: false, status: 0, statusText: String(e.message || e), images: [] };
+      }
+      if (result.ok && result.images?.length) break;
+      if (attempt < 2) await new Promise((r) => setTimeout(r, 800 * (attempt + 1)));
+    }
     const images = Array.isArray(result.images) ? result.images : [];
     const entry = {
       title: item.label ? `Chapter ${item.label}` : `Chapter ${item.chapter}`,
@@ -568,6 +592,9 @@ async function main() {
     return entry;
   });
   if (targets.length > 0) process.stderr.write("\n");
+  for (const c of fetched) {
+    if (c.error) console.error(`! Ch.${c.chapterKey || c.chapter}: ${c.error}`);
+  }
 
   const newWithImages = fetched.filter(
     (c) => Array.isArray(c.images) && c.images.length > 0
@@ -583,39 +610,26 @@ async function main() {
     return;
   }
 
-  const fetchedByUrl = new Map(fetched.map((c) => [normalizeUrl(c.url), c]));
-  const finalChapters = [];
-  const seenNums = new Set();
-  for (const item of ordered) {
-    const keyUrl = normalizeUrl(item.url);
-    const take = fetchedByUrl.get(keyUrl) || carry.get(item.url);
-    if (!take) continue;
-    finalChapters.push({
-      ...take,
-      title: item.label ? `Chapter ${item.label}` : take.title,
-      chapter: item.chapter,
-      chapterKey: item.chapterKey,
-      chapterLabel: item.label,
-      url: item.url,
+  let finalChapters;
+  if (existing && Array.isArray(existing.chapters) && existing.chapters.length) {
+    // Keep every stored chapter as-is (including variants sharing a number)
+    // and only add newly fetched chapters that have images.
+    const addedNums = new Set(newWithImages.map((c) => Number(c.chapter)));
+    const kept = existing.chapters.filter((ch) => {
+      const hasImages = Array.isArray(ch?.images) && ch.images.length > 0;
+      return hasImages || !addedNums.has(Number(ch?.chapter));
     });
-    if (Number.isFinite(item.chapter)) seenNums.add(item.chapter);
-  }
-
-  // Keep local-only chapters (e.g. missing on mgeko list) when merging.
-  if (existing && Array.isArray(existing.chapters)) {
-    for (const ch of existing.chapters) {
-      const n = Number(ch && ch.chapter);
-      if (!Number.isFinite(n) || seenNums.has(n)) continue;
-      if (!Array.isArray(ch.images) || ch.images.length === 0) continue;
-      finalChapters.push(ch);
-      seenNums.add(n);
+    finalChapters = kept;
+    for (const ch of newWithImages) {
+      const n = Number(ch.chapter);
+      let at = 0;
+      for (let i = 0; i < finalChapters.length; i++) {
+        if (Number(finalChapters[i].chapter) <= n) at = i + 1;
+      }
+      finalChapters.splice(at, 0, ch);
     }
-    finalChapters.sort((a, b) => {
-      const na = Number(a.chapter);
-      const nb = Number(b.chapter);
-      if (Number.isFinite(na) && Number.isFinite(nb) && na !== nb) return na - nb;
-      return String(a.title || "").localeCompare(String(b.title || ""));
-    });
+  } else {
+    finalChapters = fetched;
   }
 
   if (!finalChapters.length) {
@@ -630,9 +644,10 @@ async function main() {
   const errors = finalChapters.filter((c) => c.error).length;
 
   const doc = {
+    ...(existing || {}),
     sampleUrl: reader.finalUrl,
-    homeUrl: homeUrl || null,
-    title,
+    homeUrl: homeUrl || existing?.homeUrl || null,
+    title: existing?.title || title,
     fromChapter,
     toChapter,
     fetchedAt: new Date().toISOString(),

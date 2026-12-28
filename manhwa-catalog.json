@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T00:04:02.931Z",
+  "updatedAt": "2026-12-28T06:00:50.133Z",
   "featuredSyncAt": "2026-12-28T00:04:02.931Z",
   "series": [
     {
@@ -1946,14 +1946,14 @@
       "dataFile": "infinite-level-up-in-murim.json",
       "title": "Infinite Level Up in Murim",
       "displayTitle": "Infinite Level Up in Murim",
-      "subtitle": "Ch. 1–280 · infinite-level-up-in-murim.json",
+      "subtitle": "Ch. 1–286 · infinite-level-up-in-murim.json",
       "source": "mgeko",
       "fromChapter": 1,
-      "toChapter": 280,
-      "chapterCount": 292,
+      "toChapter": 286,
+      "chapterCount": 298,
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/61609.png",
       "featured": true,
-      "contentUpdatedAt": "2026-09-11T08:56:46.352Z"
+      "contentUpdatedAt": "2026-12-28T06:00:49.046Z"
     },
     {
       "dataFile": "one-piece-dao-hai-tac-truyen-one-piece.json",
