@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/nano-machine-7de80a82",
   "title": "Nano Machine",
   "fromChapter": 1,
-  "toChapter": 343,
-  "fetchedAt": "2026-12-17T00:03:21.147Z",
+  "toChapter": 344,
+  "fetchedAt": "2026-12-29T00:05:04.227Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/nano-machine.e31bdb.webp",
   "chapters": [
@@ -7261,6 +7261,31 @@
         "https://cdn.asurascans.com/asura-images/chapters/nano-machine/343/30a5e0.webp?v=1797441725",
         "https://cdn.asurascans.com/asura-images/chapters/nano-machine/343/cc22f5.webp?v=1797441725",
         "https://cdn.asurascans.com/asura-images/chapters/nano-machine/343/8ddd32.webp?v=1797441725"
+      ]
+    },
+    {
+      "title": "Chapter 344",
+      "chapter": 344,
+      "url": "https://asurascans.com/comics/nano-machine-7de80a82/chapter/344",
+      "finalUrl": "https://asurascans.com/comics/nano-machine-c987e2a8/chapter/344",
+      "total": 16,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/3196bf.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/0a438a.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/39d0c8.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/63c35a.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/25bedb.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/a85829.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/cb35d6.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/adb395.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/05cc8d.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/e165f1.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/cf510c.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/724afb.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/65a9c9.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/b5ab93.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/6f6a95.webp?v=1798468158",
+        "https://cdn.asurascans.com/asura-images/chapters/nano-machine/344/2b9c52.webp?v=1798468158"
       ]
     }
   ]
