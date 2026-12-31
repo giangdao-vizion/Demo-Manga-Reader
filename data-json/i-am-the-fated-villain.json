@@ -3,8 +3,8 @@
   "homeUrl": "https://asurascans.com/comics/i-am-the-fated-villain-1d35e5bd",
   "title": "I Am the Fated Villain",
   "fromChapter": 1,
-  "toChapter": 379,
-  "fetchedAt": "2026-12-30T00:03:30.280Z",
+  "toChapter": 380,
+  "fetchedAt": "2026-12-31T00:05:43.645Z",
   "source": "asura",
   "coverUrl": "https://cdn.asurascans.com/asura-images/covers/i-am-the-fated-villain.e8d6b3.webp",
   "chapters": [
@@ -7238,6 +7238,23 @@
         "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/379/79d30d.webp?v=1798526869",
         "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/379/52becd.webp?v=1798526869",
         "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/379/a7106a.webp?v=1798526869"
+      ]
+    },
+    {
+      "title": "Chapter 380",
+      "chapter": 380,
+      "url": "https://asurascans.com/comics/i-am-the-fated-villain-1d35e5bd/chapter/380",
+      "finalUrl": "https://asurascans.com/comics/i-am-the-fated-villain-c987e2a8/chapter/380",
+      "total": 8,
+      "images": [
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/2318e0.webp?v=1798573025",
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/4509e3.webp?v=1798573025",
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/4fdd3f.webp?v=1798573025",
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/ef31cc.webp?v=1798573025",
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/e248be.webp?v=1798573025",
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/6311c9.webp?v=1798573025",
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/621a70.webp?v=1798573025",
+        "https://cdn.asurascans.com/asura-images/chapters/i-am-the-fated-villain/380/b58dba.webp?v=1798573025"
       ]
     }
   ]
