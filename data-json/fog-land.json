@@ -3,8 +3,8 @@
   "homeUrl": "https://www.mgeko.cc/manga/fog-land/",
   "title": "Fog Land",
   "fromChapter": 0,
-  "toChapter": 70,
-  "fetchedAt": "2026-12-29T00:06:05.911Z",
+  "toChapter": 71,
+  "fetchedAt": "2027-01-02T16:43:22.792Z",
   "source": "mgeko",
   "chapters": [
     {
@@ -2677,6 +2677,42 @@
         "https://imgsrv5.com/sv2/comic/fog-land/chapter-70/103.jpg",
         "https://imgsrv5.com/sv2/comic/fog-land/chapter-70/104.jpg",
         "https://imgsrv5.com/sv2/comic/fog-land/chapter-70/105.jpg",
+        "https://imgsrv5.com/credits-mgeko.png"
+      ]
+    },
+    {
+      "title": "Chapter 71-eng-li",
+      "chapter": 71,
+      "chapterKey": "71",
+      "chapterLabel": "71-eng-li",
+      "url": "https://www.mgeko.cc/reader/en/fog-land-chapter-71-eng-li/",
+      "finalUrl": "https://www.mgeko.cc/reader/en/fog-land-chapter-71-eng-li/",
+      "total": 25,
+      "images": [
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/0.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/1.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/2.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/3.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/4.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/5.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/6.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/7.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/8.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/9.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/10.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/11.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/12.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/13.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/14.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/15.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/16.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/17.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/18.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/19.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/20.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/21.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/22.jpg",
+        "https://imgsrv5.com/sv2/comic/fog-land/chapter-71/23.jpg",
         "https://imgsrv5.com/credits-mgeko.png"
       ]
     }

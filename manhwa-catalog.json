@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T00:03:56.896Z",
+  "updatedAt": "2027-01-02T16:57:29.601Z",
   "featuredSyncAt": "2027-01-02T00:03:56.896Z",
   "series": [
     {
@@ -16,7 +16,7 @@
       "contentSyncComplete": true,
       "contentSyncNote": "Nguồn mgeko.cc (chuyển từ mangasis; đủ 1–269).",
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/a-returner-s-magic-should-be-speci.png",
-      "contentUpdatedAt": "2026-09-19T08:03:22.224Z",
+      "contentUpdatedAt": "2027-01-02T16:56:47.064Z",
       "featured": false
     },
     {
@@ -663,17 +663,17 @@
       "dataFile": "murim-login.json",
       "title": "Murim Login",
       "displayTitle": "Murim Login",
-      "subtitle": "Ch. 1–258 · murim-login.json",
+      "subtitle": "Ch. 1–259 · murim-login.json",
       "source": "mgeko",
       "fromChapter": 1,
-      "toChapter": 258,
-      "chapterCount": 261,
+      "toChapter": 259,
+      "chapterCount": 262,
       "sqliteSeriesId": 70,
       "contentSyncComplete": true,
       "contentSyncNote": "250 tải OK, 0 đã có trong DB, 0 lỗi / 250 ch trong scope",
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/854669655_29393509203671855_6886954002404884693_n.png",
       "featured": true,
-      "contentUpdatedAt": "2026-12-28T06:01:18.870Z"
+      "contentUpdatedAt": "2027-01-02T16:43:02.492Z"
     },
     {
       "dataFile": "murim-rpg-simulation.json",
@@ -1872,7 +1872,7 @@
       "toChapter": 379,
       "chapterCount": 379,
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/apex-future-martial-arts.jpg",
-      "contentUpdatedAt": "2026-12-31T00:05:32.447Z",
+      "contentUpdatedAt": "2027-01-02T16:53:44.048Z",
       "featured": true
     },
     {
@@ -1953,7 +1953,7 @@
       "chapterCount": 298,
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/61609.png",
       "featured": true,
-      "contentUpdatedAt": "2026-12-28T06:00:49.046Z"
+      "contentUpdatedAt": "2027-01-02T16:53:43.494Z"
     },
     {
       "dataFile": "one-piece-dao-hai-tac-truyen-one-piece.json",
@@ -5552,13 +5552,13 @@
       "dataFile": "ruler-of-the-land.json",
       "title": "Ruler of the land",
       "displayTitle": "Ruler of the land",
-      "subtitle": "Ch. 1–735 · ruler-of-the-land.json",
+      "subtitle": "Ch. 1–736 · ruler-of-the-land.json",
       "source": "mgeko",
       "fromChapter": 1,
-      "toChapter": 735,
-      "chapterCount": 677,
+      "toChapter": 736,
+      "chapterCount": 673,
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/7322.jpg",
-      "contentUpdatedAt": "2026-12-28T06:01:50.769Z"
+      "contentUpdatedAt": "2027-01-02T16:53:56.661Z"
     },
     {
       "sqliteSeriesId": null,
@@ -5567,14 +5567,14 @@
       "dataFile": "fog-land.json",
       "title": "Fog Land",
       "displayTitle": "Fog Land",
-      "subtitle": "Ch. 0–70 · fog-land.json",
+      "subtitle": "Ch. 0–71 · fog-land.json",
       "source": "mgeko",
       "fromChapter": 0,
-      "toChapter": 70,
-      "chapterCount": 71,
+      "toChapter": 71,
+      "chapterCount": 72,
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/1759933224-68e67328e1755-fogland.jpg",
       "featured": true,
-      "contentUpdatedAt": "2026-12-29T00:06:05.932Z"
+      "contentUpdatedAt": "2027-01-02T16:43:22.792Z"
     },
     {
       "sqliteSeriesId": null,
@@ -5622,7 +5622,7 @@
       "chapterCount": 217,
       "coverUrl": "https://www.mgeko.cc/media/manga_covers/lars-reincnaton.jpg",
       "featured": true,
-      "contentUpdatedAt": "2026-09-04T18:18:25.589Z"
+      "contentUpdatedAt": "2027-01-02T16:53:56.650Z"
     },
     {
       "sqliteSeriesId": null,

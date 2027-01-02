@@ -3,8 +3,8 @@
   "homeUrl": "https://www.mgeko.cc/manga/murim-login/",
   "title": "Murim Login",
   "fromChapter": 1,
-  "toChapter": 258,
-  "fetchedAt": "2026-12-28T06:01:18.870Z",
+  "toChapter": 259,
+  "fetchedAt": "2027-01-02T16:43:02.492Z",
   "source": "mgeko",
   "chapters": [
     {
@@ -6917,6 +6917,35 @@
         "https://imgsrv5.com/sv2/comic/murim-login/chapter-258/33.jpg",
         "https://imgsrv5.com/sv2/comic/murim-login/chapter-258/34.jpg",
         "https://imgsrv5.com/sv2/comic/murim-login/chapter-258/35.jpg",
+        "https://imgsrv5.com/credits-mgeko.png"
+      ]
+    },
+    {
+      "title": "Chapter 259-eng-li",
+      "chapter": 259,
+      "chapterKey": "259",
+      "chapterLabel": "259-eng-li",
+      "url": "https://www.mgeko.cc/reader/en/murim-login-chapter-259-eng-li/",
+      "finalUrl": "https://www.mgeko.cc/reader/en/murim-login-chapter-259-eng-li/",
+      "total": 18,
+      "images": [
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/0.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/1.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/2.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/3.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/4.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/5.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/6.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/7.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/8.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/9.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/10.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/11.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/12.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/13.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/14.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/15.jpg",
+        "https://imgsrv5.com/sv2/comic/murim-login/chapter-259/16.jpg",
         "https://imgsrv5.com/credits-mgeko.png"
       ]
     }
